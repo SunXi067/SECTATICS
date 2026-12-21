@@ -1,5 +1,3 @@
-<p align="center"><img src="static/img/emblem-512.png" width="150" alt="SECTACTICS emblem: a shield holding a report, a database and a rising bar chart"></p>
-
 # SECTACTICS
 
 Load almost any table of records and get an interactive dashboard of the questions a manager would ask of it, plus two
