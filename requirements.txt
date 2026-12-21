@@ -1,0 +1,26 @@
+# Core (everything the app, engine, reports and tests use)
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+flask>=3.0
+itsdangerous>=2.1
+reportlab>=4.0
+python-docx>=1.1
+matplotlib>=3.8
+openpyxl>=3.1          # reading .xlsx
+xlsxwriter>=3.1        # writing .xlsx
+requests>=2.31         # Razorpay calls (only used when live keys are set)
+cryptography>=42       # encrypts saved analyses; without it accounts and saving switch themselves off
+
+# Reading more kinds of file (each is optional; a missing one gives a plain message when such a file is uploaded)
+xlrd>=2.0              # old .xls
+odfpy>=1.4             # .ods
+chardet>=5.0           # text encodings of CSV and SQL files
+pyarrow>=15            # .parquet and .feather
+pyreadr>=0.5           # R .rds and .RData files (R and Python scripts need nothing extra)
+
+# Development
+
+pytest>=8              # tests
+python-pptx>=1.0       # tests only: builds a sample .pptx to check that it is refused
